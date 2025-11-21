@@ -1,0 +1,16 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "hello-project",
+  "steps": [
+    {
+      "file": "index.js",
+      "description": "log hello",
+      "line": 1
+    },
+    {
+      "file": "index2.js",
+      "description": "test2",
+      "line": 1
+    }
+  ]
+}
